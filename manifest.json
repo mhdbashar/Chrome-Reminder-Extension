@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": " \u200Fمذكّر بالصلاة على النبي محمّد 🌿",
+  "version": "1.3",
+  "description": "\u200Fتذكير بالصلاة على النبي محمد ﷺ مع تذكيرات عشوائية وعداد يظهر عدد التذكيرات. واجهة عربية كاملة مع إمكانية إعادة تعيين العداد وتخصيص فترة التذكيرات.",
+  "permissions": ["notifications", "alarms", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": "icon.png",
+    "default_popup": "popup.html"
+  },
+   "icons": {              
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icon.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

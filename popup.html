@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إعدادات المذكّر</title>
+  <style>
+    body { font-family: Arial, sans-serif; min-width: 240px; padding: 10px; direction: rtl; text-align: right;}
+    label { display: block; margin-top: 8px; }
+    input { width: 100%; padding: 4px; margin-top: 2px; }
+    label, span, button {
+    display: block;
+    text-align: right;    /* Ensure each element aligns right */
+    }
+    button { margin-top: 10px; padding: 6px; width: 100%; border: none; border-radius: 6px; cursor: pointer; }
+    #notifyBtn { background: #4CAF50; color: white; }
+    #resetBtn { background: #f44336; color: white; }
+    #saveBtn { background: #2196F3; color: white; }
+  </style>
+</head>
+<body>
+  <span id="count">جارٍ التحميل...</span>
+
+  <label>الحد الأدنى للدقائق:
+    <input type="number" id="minInput" min="1" value="30">
+  </label>
+  <label>الحد الأقصى للدقائق:
+    <input type="number" id="maxInput" min="1" value="120">
+  </label>
+  <button id="saveBtn">حفظ الإعدادات</button>
+
+  <button id="notifyBtn">إظهار التذكير</button>
+  <button id="resetBtn">إعادة تعيين العداد</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
